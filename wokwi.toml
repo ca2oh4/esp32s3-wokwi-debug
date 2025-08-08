@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = 'target\xtensa-esp32s3-espidf\debug\e-ws'
+elf = 'target\xtensa-esp32s3-espidf\debug\e-ws'
+gdbServerPort = 4399
